@@ -1,0 +1,27 @@
+###
+POST http://127.0.0.1:8000/register/
+Content-Type: application/json
+
+{
+
+    "username":"css",
+    "password":"Password@123",
+    "email":"css@gmail.com"
+}
+
+###
+POST http://127.0.0.1:8000/vehicle/
+Content-Type: application/json
+Authorization:  Basic python:Password@123
+
+{
+
+    "name":"hero honda",
+    "year":"1855",
+    "model":"85 model",
+    "user_type":"second owner",
+    "price":100000,
+    "fuel_type":"petrol",
+    "running_km":2000,
+    "owner":1
+}
